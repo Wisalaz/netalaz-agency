@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 90" fill="none">
+  <!-- WiFi dot -->
+  <circle cx="192" cy="44" r="5.5" fill="#2DD4BF"/>
+  <!-- WiFi arc 1 (inner) -->
+  <path d="M178 35 Q192 22 206 35" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <!-- WiFi arc 2 (outer) -->
+  <path d="M169 27 Q192 10 215 27" stroke="#2DD4BF" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Netalaz text -->
+  <text
+    x="8"
+    y="72"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="52"
+    font-weight="800"
+    fill="#FFFFFF"
+    letter-spacing="-1"
+  >Netalaz</text>
+</svg>
